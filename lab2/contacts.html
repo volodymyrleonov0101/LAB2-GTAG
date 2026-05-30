@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контактна інформація кав'ярні">
+    <meta name="author" content="Леонов Володимир">
+    <title>Контакти - Кав'ярня "Тепле Горнятко"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="header__title" id="top">Наші контакти</h1>
+        <nav class="nav">
+            <a class="nav__link" href="index.html">Головна</a>
+            <a class="nav__link" href="about.html">Про нас</a>
+            <a class="nav__link" href="menu.html">Наше меню</a>
+            <a class="nav__link nav__link--active" href="contacts.html">Контакти</a>
+        </nav>
+    </header>
+
+    <!-- CSS Grid з двома колонками: форма + інфо -->
+    <main class="page-grid">
+
+        <section class="page-grid__main">
+            <h2 class="section__title">Як нас знайти</h2>
+            <p class="article__text">Завітайте до нас на філіжанку кави або замовляйте десерти з собою!</p>
+            <p class="article__text"><strong>Адреса:</strong> вул. Кавова, 12, м. Харків</p>
+            <p class="article__text"><strong>Email:</strong> <a href="mailto:hello@teple-gornyatko.ua">hello@teple-gornyatko.ua</a></p>
+            <p class="article__text"><strong>Телефон:</strong> +380 99 123 45 67</p>
+
+            <!-- Додаткова сторінка Блок 2 завдання 1: форма зворотного зв'язку -->
+            <h3 class="section__title">Написати нам</h3>
+            <form class="form" action="#" method="post">
+
+                <div class="form__group">
+                    <label class="form__label" for="name">Ваше ім'я:</label>
+                    <input class="form__input" type="text" id="name" name="name"
+                           placeholder="Іван Іванов" required maxlength="50">
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="email">Email:</label>
+                    <input class="form__input" type="email" id="email" name="email"
+                           placeholder="example@email.com" required>
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="tel">Телефон:</label>
+                    <input class="form__input" type="tel" id="tel" name="tel"
+                           placeholder="+380XXXXXXXXX"
+                           pattern="\+380[0-9]{9}" title="Формат: +380XXXXXXXXX">
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="url">Ваш сайт (якщо є):</label>
+                    <input class="form__input" type="url" id="url" name="url"
+                           placeholder="https://yoursite.com">
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="visit">Бажана дата відвідування:</label>
+                    <input class="form__input" type="datetime-local" id="visit" name="visit">
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="persons">Кількість осіб (1–20):</label>
+                    <input class="form__input" type="number" id="persons" name="persons"
+                           min="1" max="20" step="1" value="2">
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="message">Повідомлення:</label>
+                    <textarea class="form__input form__textarea" id="message" name="message"
+                              rows="5" maxlength="500"
+                              placeholder="Ваше запитання або побажання..."></textarea>
+                </div>
+
+                <button class="form__btn" type="submit">Надіслати</button>
+            </form>
+
+            <p><a href="#top">↑ Повернутися до початку сторінки</a></p>
+        </section>
+
+        <aside class="page-grid__aside">
+            <h4 class="sidebar__title">Режим роботи</h4>
+            <ul class="sidebar__list">
+                <li class="sidebar__item">Пн–Пт: 08:00–20:00</li>
+                <li class="sidebar__item">Сб–Нд: 09:00–21:00</li>
+            </ul>
+
+            <h4 class="sidebar__title">Соцмережі</h4>
+            <ul class="sidebar__list">
+                <li class="sidebar__item"><a class="sidebar__link" href="https://instagram.com" target="_blank">Instagram</a></li>
+                <li class="sidebar__item"><a class="sidebar__link" href="https://facebook.com" target="_blank">Facebook</a></li>
+            </ul>
+
+            <!-- Фрейм з картою (Блок 2, завдання 2 — фрейм на сторінці) -->
+            <h4 class="sidebar__title">Ми на карті</h4>
+            <iframe class="sidebar__map"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=36.2,49.9,36.4,50.1&layer=mapnik"
+                    title="Карта розташування"
+                    width="100%"
+                    height="200"
+                    loading="lazy">
+            </iframe>
+        </aside>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026 Кав'ярня "Тепле Горнятко". Навчальний проєкт.</p>
+        <p class="footer__text">Розробник: Леонов Володимир | ХНУРЕ</p>
+    </footer>
+
+    <a class="fixed-btn" href="#top" title="Вгору">☕</a>
+
+</body>
+</html>

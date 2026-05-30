@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Про нашу кав'ярню — команда, цінності, галерея">
+    <meta name="author" content="Леонов Володимир">
+    <title>Про нас - Кав'ярня "Тепле Горнятко"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="header__title" id="top">Про нас</h1>
+        <nav class="nav">
+            <a class="nav__link" href="index.html">Головна</a>
+            <a class="nav__link nav__link--active" href="about.html">Про нас</a>
+            <a class="nav__link" href="menu.html">Наше меню</a>
+            <a class="nav__link" href="contacts.html">Контакти</a>
+        </nav>
+    </header>
+
+    <!-- Блок 2, завдання 1: додаткова сторінка зі структурою CSS Grid Layout -->
+    <!-- Макет: hero (повна ширина), потім 3 колонки, потім 2 колонки -->
+    <main class="about-grid" id="main-content">
+
+        <!-- Рядок 1: hero-блок на всю ширину -->
+        <section class="about-grid__hero">
+            <h2 class="section__title section__title--light">Наша історія</h2>
+            <p class="about__lead">
+                Кав'ярня "Тепле Горнятко" була заснована у 2020 році з простою ідеєю:
+                створити місце, де кожен гість почувається як вдома. Ми обираємо зерна
+                вручну, обсмажуємо їх самі і щодня з любов'ю готуємо для вас.
+            </p>
+        </section>
+
+        <!-- Рядок 2: три рівні колонки — наші цінності -->
+        <article class="about-grid__value about-grid__value--1">
+            <div class="value-card">
+                <span class="value-card__icon">☕</span>
+                <h3 class="value-card__title">Якість</h3>
+                <p class="value-card__text">Тільки свіжообсмажені зерна арабіки з перевірених плантацій Ефіопії та Колумбії.</p>
+            </div>
+        </article>
+
+        <article class="about-grid__value about-grid__value--2">
+            <div class="value-card">
+                <span class="value-card__icon">🤝</span>
+                <h3 class="value-card__title">Тепло</h3>
+                <p class="value-card__text">Кожен гість — це друг. Ми пам'ятаємо ваші улюблені напої і раді бачити вас знову.</p>
+            </div>
+        </article>
+
+        <article class="about-grid__value about-grid__value--3">
+            <div class="value-card">
+                <span class="value-card__icon">🌱</span>
+                <h3 class="value-card__title">Відповідальність</h3>
+                <p class="value-card__text">Ми підтримуємо локальних виробників і дбаємо про довкілля: паперові стакани, без пластику.</p>
+            </div>
+        </article>
+
+        <!-- Рядок 3: велике фото + текст про команду (2 нерівні колонки) -->
+        <figure class="about-grid__photo">
+            <img class="about__img" src="coffe.png" alt="Наша кава" width="500">
+            <figcaption class="about__caption">Свіжезварена кава щоранку</figcaption>
+        </figure>
+
+        <section class="about-grid__team">
+            <h2 class="section__title">Наша команда</h2>
+            <p class="article__text">
+                У нас працюють справжні ентузіасти кавової культури. Наші бариста
+                проходять навчання в провідних школах України та регулярно беруть
+                участь у чемпіонатах.
+            </p>
+
+            <!-- Вкладена міні-сітка: картки команди -->
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-card__avatar">👩‍🍳</div>
+                    <strong class="team-card__name">Олена</strong>
+                    <span class="team-card__role">Шеф-бариста</span>
+                </div>
+                <div class="team-card">
+                    <div class="team-card__avatar">👨‍🍳</div>
+                    <strong class="team-card__name">Михайло</strong>
+                    <span class="team-card__role">Ростер</span>
+                </div>
+                <div class="team-card">
+                    <div class="team-card__avatar">👩‍🎨</div>
+                    <strong class="team-card__name">Дарина</strong>
+                    <span class="team-card__role">Кондитер</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Рядок 4: статистика — 4 рівні колонки -->
+        <div class="about-grid__stat about-grid__stat--1">
+            <div class="stat-card">
+                <span class="stat-card__number">5+</span>
+                <span class="stat-card__label">років роботи</span>
+            </div>
+        </div>
+        <div class="about-grid__stat about-grid__stat--2">
+            <div class="stat-card">
+                <span class="stat-card__number">200+</span>
+                <span class="stat-card__label">чашок щодня</span>
+            </div>
+        </div>
+        <div class="about-grid__stat about-grid__stat--3">
+            <div class="stat-card">
+                <span class="stat-card__number">12</span>
+                <span class="stat-card__label">сортів зерен</span>
+            </div>
+        </div>
+        <div class="about-grid__stat about-grid__stat--4">
+            <div class="stat-card">
+                <span class="stat-card__number">4.9★</span>
+                <span class="stat-card__label">рейтинг Google</span>
+            </div>
+        </div>
+
+        <!-- Рядок 5: зображення зерен на всю ширину + підпис -->
+        <section class="about-grid__banner">
+            <img class="about__img about__img--banner" src="cup.png" alt="Наша кавова чашка" width="300">
+            <div class="about__banner-text">
+                <h3 class="section__title section__title--light">Запрошуємо щодня</h3>
+                <p class="about__lead">Пн–Пт: 08:00–20:00 &nbsp;|&nbsp; Сб–Нд: 09:00–21:00</p>
+                <a class="about__cta" href="contacts.html">Знайти нас на карті →</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026 Кав'ярня "Тепле Горнятко". Навчальний проєкт.</p>
+        <p class="footer__text">Розробник: Леонов Володимир | ХНУРЕ</p>
+    </footer>
+
+    <!-- Fixed елемент (Блок 2, завдання 3): деформується при наведенні -->
+    <a class="fixed-btn" href="#top" title="Вгору">☕</a>
+
+</body>
+</html>

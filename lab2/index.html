@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Головна сторінка затишної кав'ярні">
+    <meta name="keywords" content="кав'ярня, кава, десерти, відпочинок">
+    <meta name="author" content="Леонов Володимир">
+    <title>Головна - Кав'ярня "Тепле Горнятко"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER — БЕМ: блок "header" -->
+    <header class="header">
+        <h1 class="header__title">Кав'ярня "Тепле Горнятко"</h1>
+        <nav class="nav">
+            <a class="nav__link nav__link--active" href="index.html">Головна</a>
+            <a class="nav__link" href="about.html">Про нас</a>
+            <a class="nav__link" href="menu.html">Наше меню</a>
+            <a class="nav__link" href="contacts.html">Контакти</a>
+        </nav>
+    </header>
+
+    <!-- MAIN — CSS Grid Layout (Блок 1, завдання 1) -->
+    <!-- HTML-структура НЕ змінена відносно ЛР №1, лише додані БЕМ-класи -->
+    <main class="page-grid" id="top">
+
+        <section class="page-grid__main">
+            <h2 class="section__title">Вітаємо у нашій кав'ярні!</h2>
+            <article class="article">
+                <h3 class="article__subtitle">Про нас</h3>
+                <p class="article__text">Ми — невелика крафтова кав'ярня у самому серці міста. Наша мета — дарувати вам гарний настрій разом із кожним ковтком свіжозвареної кави.</p>
+                <p class="article__text">У нас ви знайдете не лише класичні напої, але й авторські десерти, приготовані з <strong>любов'ю</strong>.</p>
+                <img class="article__img" src="coffe.png" alt="Чашка кави" width="400">
+            </article>
+
+            <h3 class="section__title">Наші переваги</h3>
+            <ol class="list list--ordered">
+                <li>Свіжеобсмажена зернова кава
+                    <ul class="list list--unordered">
+                        <li>Арабіка з Ефіопії</li>
+                        <li>Бленди власної розробки</li>
+                    </ul>
+                </li>
+                <li>Домашні десерти</li>
+                <li>Затишна атмосфера</li>
+            </ol>
+
+            <p><a href="#top">↑ Повернутися до початку сторінки</a></p>
+        </section>
+
+        <aside class="page-grid__aside">
+            <h4 class="sidebar__title">Цікавий факт</h4>
+            <p class="sidebar__text">Кава є другим за обсягами торгівлі товаром у світі після нафти. Щодня у світі випивають близько 2,25 мільярда чашок кави!</p>
+
+            <h4 class="sidebar__title">Швидкий перехід</h4>
+            <ul class="sidebar__list">
+                <li class="sidebar__item"><a class="sidebar__link" href="menu.html">📋 Переглянути меню</a></li>
+                <li class="sidebar__item"><a class="sidebar__link" href="contacts.html">📍 Як нас знайти</a></li>
+            </ul>
+
+            <h4 class="sidebar__title">Ми у мережі</h4>
+            <ul class="sidebar__list">
+                <li class="sidebar__item"><a class="sidebar__link" href="https://instagram.com" target="_blank">Instagram</a></li>
+                <li class="sidebar__item"><a class="sidebar__link" href="https://facebook.com" target="_blank">Facebook</a></li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026 Кав'ярня "Тепле Горнятко". Навчальний проєкт.</p>
+        <p class="footer__text">Розробник: Леонов Володимир | ХНУРЕ</p>
+    </footer>
+
+    <!-- FIXED елемент (Блок 2, завдання 3): у правому нижньому куті, деформується при наведенні -->
+    <a class="fixed-btn" href="contacts.html" title="Зв'язатися з нами">☕</a>
+
+</body>
+</html>

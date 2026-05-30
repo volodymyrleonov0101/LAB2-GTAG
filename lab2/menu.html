@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Меню нашої кав'ярні та графік роботи">
+    <meta name="author" content="Леонов Володимир">
+    <title>Меню - Кав'ярня "Тепле Горнятко"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="header__title">Меню та Розклад</h1>
+        <nav class="nav">
+            <a class="nav__link" href="index.html">Головна</a>
+            <a class="nav__link" href="about.html">Про нас</a>
+            <a class="nav__link nav__link--active" href="menu.html">Наше меню</a>
+            <a class="nav__link" href="contacts.html">Контакти</a>
+        </nav>
+    </header>
+
+    <!-- CSS Grid — одна колонка на цій сторінці (весь main — повна ширина) -->
+    <main class="page-grid page-grid--full">
+
+        <section class="page-grid__main">
+            <h2 class="section__title">Що ми пропонуємо</h2>
+
+            <ol class="list list--ordered">
+                <li>Гарячі напої
+                    <ul class="list list--unordered">
+                        <li>Еспресо / Американо</li>
+                        <li>Капучино / Лате</li>
+                    </ul>
+                </li>
+                <li>Холодні напої (Айс-лате, Лимонади)</li>
+                <li>Свіжа випічка (Круасани, Макаронс)</li>
+            </ol>
+
+            <img class="article__img" src="cup.png" alt="Кавова чашка" width="300">
+
+            <h3 class="section__title">Наш графік роботи</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th class="table__head">День тижня</th>
+                        <th class="table__head">Години роботи</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table__row">
+                        <td class="table__cell">Понеділок - П'ятниця</td>
+                        <td class="table__cell">08:00 - 20:00</td>
+                    </tr>
+                    <tr class="table__row table__row--alt">
+                        <td class="table__cell">Субота - Неділя</td>
+                        <td class="table__cell">09:00 - 21:00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="section__title">Ціни на напої</h3>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th class="table__head">Напій</th>
+                        <th class="table__head">Об'єм</th>
+                        <th class="table__head">Ціна (грн)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table__row">
+                        <td class="table__cell">Еспресо</td>
+                        <td class="table__cell">30 мл</td>
+                        <td class="table__cell">45</td>
+                    </tr>
+                    <tr class="table__row table__row--alt">
+                        <td class="table__cell">Капучино</td>
+                        <td class="table__cell">200 мл</td>
+                        <td class="table__cell">75</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell">Лате</td>
+                        <td class="table__cell">300 мл</td>
+                        <td class="table__cell">85</td>
+                    </tr>
+                    <tr class="table__row table__row--alt">
+                        <td class="table__cell">Айс-лате</td>
+                        <td class="table__cell">400 мл</td>
+                        <td class="table__cell">95</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026 Кав'ярня "Тепле Горнятко". Навчальний проєкт.</p>
+        <p class="footer__text">Розробник: Леонов Володимир | ХНУРЕ</p>
+    </footer>
+
+    <a class="fixed-btn" href="contacts.html" title="Зв'язатися з нами">☕</a>
+
+</body>
+</html>
